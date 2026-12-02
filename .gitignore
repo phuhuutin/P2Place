@@ -18,3 +18,10 @@ experiments/investigations/
 
 # Dashboard copy — not part of the peer codebase
 p2place-battle-dashboard/
+
+# Local run output and evidence — kept on disk, never pushed
+/results/
+/state/
+/logs/
+/paint_demo_runs/
+p2place_dashboard/ReportResults/
