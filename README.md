@@ -120,12 +120,4 @@ Each ZIP now contains one folder per profile (`A/summary.json`, `B/summary.json`
 1. Open `p2place_dashboard/index.html` in Chrome or Edge (works from `file://`).
 2. Click **Import ZIP / JSON** and select the ZIP(s). Add both ZIPs if you want
    A/B and B/C profiles side by side; each folder with a `summary.json` becomes one profile.
-3. Open the **Compare profiles** tab, select the runs, and compare success rate,
-   latency, verification checkpoints, throughput, and replication N over time.
 
-Profiles are saved in the browser (IndexedDB); nothing is uploaded. To use the
-optional **Load example profiles** button, serve the folder instead:
-`cd p2place_dashboard && python3 start_server.py` → `http://localhost:8080`.
-
-> Keep seed, workload, duration, node count, and fault plan identical between
-> strategies — otherwise the comparison is not fair.
